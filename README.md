@@ -9,7 +9,7 @@ I build event-driven, distributed healthcare platforms with Java and Spring, and
 - **Backend:** Java, Spring Boot, Spring AI, Spring Security, REST APIs, microservices
 - **Distributed systems:** PostgreSQL, Redis, Apache Kafka, event-driven architecture
 - **Cloud and DevOps:** AWS, Docker, Kubernetes, Helm, Prometheus, CI/CD
-- **AI/LLM:** RAG, pgvector, prompt engineering, LoT, AI agents, MCP
+- **AI/LLM:** RAG, pgvector, prompt engineering, LoRA/PEFT, AI agents, MCP
 - **Other:** TypeScript, Python, JavaScript, Rust, SQL, TDD, DDD, hexagonal architecture
 
 ## Featured projects
